@@ -1,5 +1,6 @@
 # Wiki
 * [Home](https://github.com/WSU-4110/QuickLit/wiki)
+* [Software Requirements Specification](https://github.com/WSU-4110/QuickLit/wiki/Software-requirements-specification)
 ## Sprint Planning
 * [Sprint 1 Planning](https://github.com/WSU-4110/QuickLit/wiki/Sprint-1-Planning)
 * [Sprint 2 Planning](https://github.com/WSU-4110/QuickLit/wiki/Sprint-2-Planning)
