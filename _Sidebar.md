@@ -22,7 +22,6 @@
 * [10/28/2021 Meeting Minutes](https://github.com/WSU-4110/QuickLit/wiki/10-28-2021-Meeting-Minutes)
 * [11/2/2021 Meeting Minutes](https://github.com/WSU-4110/QuickLit/wiki/11-2-2021-Meeting-Minutes)
 * [11/9/2021 Meeting Minutes](https://github.com/WSU-4110/QuickLit/wiki/11-9-2021-Meeting-Minutes)
-* [11/11/2021 Meeting Minutes](https://github.com/WSU-4110/QuickLit/wiki/11-11-2021-Meeting-Minutes)
 * [11/16/2021 Meeting Minutes](https://github.com/WSU-4110/QuickLit/wiki/11-16-2021-Meeting-Minutes)
 * [11/21/2021 Meeting Minutes](https://github.com/WSU-4110/QuickLit/wiki/11-21-2021-Meeting-Minutes)
 * [11/22/2021 Meeting Minutes](https://github.com/WSU-4110/QuickLit/wiki/11-22-2021-Meeting-Minutes)
