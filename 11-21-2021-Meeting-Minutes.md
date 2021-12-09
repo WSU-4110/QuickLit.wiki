@@ -1,5 +1,4 @@
 # General
-* Alex switching to Frontend development
 * Peer coding
 # Discussion
 * Sprint 3 Progress Report
