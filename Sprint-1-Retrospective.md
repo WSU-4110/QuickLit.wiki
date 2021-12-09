@@ -1,7 +1,5 @@
-# Sprint 1 Retrospective
+# Start Doing
 
-## Start Doing
+# Stop Doing
 
-## Stop Doing
-
-## Continue Doing
+# Continue Doing
