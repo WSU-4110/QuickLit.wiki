@@ -1,4 +1,5 @@
 # Tasks
+* Create a discord for Code Reviews
 * Get a domain for QuickLit
 * Establish endpoints
 * FR17. NavBar
