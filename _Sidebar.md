@@ -9,3 +9,4 @@
 * [Sprint 2 Retrospective](https://github.com/WSU-4110/QuickLit/wiki/Sprint-2-Retrospective)
 * [Sprint 3 Retrospective](https://github.com/WSU-4110/QuickLit/wiki/Sprint-3-Retrospective)
 ## Meeting Minutes
+[10/12/2021 Meeting Minutes](https://github.com/WSU-4110/QuickLit/wiki/10-12-2021-Meeting-Minutes)
