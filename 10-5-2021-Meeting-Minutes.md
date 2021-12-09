@@ -1,3 +1,5 @@
+# General
+* Discord server and bot created for code reviews
 # Discussion
 * Progress report on Sprint 1 
 * General questions on learning the tech stack and creating endpoints
