@@ -1,9 +1,9 @@
 # General
 * Peer coding
-* Lots of time wasted on Redux
+* Adding functionality for the Sprint 3 Demo
 # Discussion
 * Sprint 3 progress report
-* Ditching general use of Redux
+* Functionality > styling
 # To do
 * Book page styling
 * Add and remove a book to/from the bookshelf
