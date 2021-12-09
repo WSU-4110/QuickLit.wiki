@@ -1,5 +1,5 @@
 # Start Doing
-* Start committing more often
+* Start committing code more often
 * Start focusing on functionality over styling
 # Stop Doing
 * Stop cramming work
